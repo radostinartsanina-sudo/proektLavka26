@@ -1,0 +1,21 @@
+Git command
+
+git clone https://github.com/AlexAsenovSZ/lavka.git
+
+------
+git add *
+git commit -m 'message'
+git push 
+
+
+
+---------
+git pull 
+
+
+
+--------- Config Only 
+git config --global user.name 'Radostina'
+git config --global user.email 'radostina_r_tsanina@zaimov-pl.com'
+
+
